@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Cadastro de Alunos</h1>
+
+<form id="formAluno">
+    <input type="text" id="nome" placeholder="Nome" required>
+    <input type="text" id="matricula" placeholder="Matrícula" required>
+    <input type="file" id="foto" accept="image/*" required>
+    <button type="submit">Cadastrar</button>
+</form>
+
+<button onclick="limparDados()">Limpar Registros</button>
+
+<div id="listaAlunos"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

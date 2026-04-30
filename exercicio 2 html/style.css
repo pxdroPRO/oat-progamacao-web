@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+#listaDocs {
+    margin-top: 20px;
+}
+
+.doc {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+}
